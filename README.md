@@ -89,7 +89,7 @@ Congratulations to all winners and participants for the brilliant approaches and
 ## 📎 Links
 
 🔗 **Competition:** [Amazon ML Challenge 2025](https://www.amazonmlchallenge.in/)  
-🔗 **LinkedIn Post:** [Our Reflection on the Journey](https://www.linkedin.com/in/meghraj-patil) 
+🔗 **LinkedIn Post:** [Our Reflection on the Journey](https://www.linkedin.com/posts/meghrajpatil_machinelearning-datascience-amazonmlchallenge-activity-7388583488939175936-uOqm?utm_source=share&utm_medium=member_desktop&rcm=ACoAAD3xQ6cB4pfoedNmVu365b97TKtE6GfxefI) 
 
 ---
 
